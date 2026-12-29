@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Unit Converter</h1>
+    <div class="demo-card">
+        <!-- 选择单位类型 -->
+        <label for="unit_type">Choose unit type:</label>
+        <select id="unit_type">
+            <option value="length">length</option>
+            <option value="weight">weight</option>  
+            <option value="temperature">temperature</option>
+        </select>
+    
+        <!-- 这里是长度单位转换的部分 -->
+        <section class="converter-section" id="length_section">
+                <h2>Length Conversion</h2>
+                <label for="length_value">input value: </label>
+                <input id="length_value" type="number" step="any">
+                <label for="length_unit">from: </label>
+                <select id="length_unit">
+                    <option value="millimeter">millimeter</option>
+                    <option value="centimeter">centimeter</option>
+                    <option value="meter">meter</option>
+                    <option value="kilometer">kilometer</option>
+                    <option value="inch">inch</option>
+                    <option value="foot">foot</option>
+                    <option value="yard">yard</option>
+                    <option value="mile">mile</option>
+                </select>
+                <label for="target_length_unit">to: </label>
+                <select id="target_length_unit">
+                    <option value="millimeter">millimeter</option>
+                    <option value="centimeter">centimeter</option>
+                    <option value="meter">meter</option>
+                    <option value="kilometer">kilometer</option>
+                    <option value="inch">inch</option>
+                    <option value="foot">foot</option>
+                    <option value="yard">yard</option>
+                    <option value="mile">mile</option>
+                </select>
+            
+            <button type="button" id="length_convert">Convert</button>
+            <p id="length_result">result will be shown here</p>
+        </section>
+        
+        <!-- 这里是重量单位转换的部分 -->
+        <section class="converter-section hidden" id="weight_section">
+            <h2>Weight Conversion</h2>
+            <label for="weight_value">input value: </label>
+            <input id="weight_value" type="number" step="any">
+            <label for="weight_unit">from: </label>
+            <select id="weight_unit">
+                <option value="milligram">milligram</option>
+                <option value="gram">gram</option>
+                <option value="kilogram">kilogram</option>
+                <option value="ounce">ounce</option>
+                <option value="pound">pound</option>
+            </select>
+            <label for="target_weight_unit">to: </label>
+            <select id="target_weight_unit">
+                <option value="milligram">milligram</option>
+                <option value="gram">gram</option>
+                <option value="kilogram">kilogram</option>
+                <option value="ounce">ounce</option>
+                <option value="pound">pound</option>
+            </select>
+            <button type="button" id="weight_convert">Convert</button>
+            <p id="weight_result">result will be shown here</p>  
+        </section>
+            
+        <!-- 这里是温度单位转换的部分 -->
+        <section class="converter-section hidden" id="temperature_section">
+            <h2>Temperature Conversion</h2>
+            <label for="temperature_value">input value: </label>
+            <input id="temperature_value" type="number" step="any">
+            <label for="temperature_unit">from: </label>
+            <select id="temperature_unit">
+                <option value="celsius">celsius</option>
+                <option value="fahrenheit">fahrenheit</option>
+                <option value="kelvin">kelvin</option>
+            </select>
+            <label for="target_temperature_unit">to: </label>
+            <select id="target_temperature_unit">
+                <option value="celsius">celsius</option>
+                <option value="fahrenheit">fahrenheit</option>
+                <option value="kelvin">kelvin</option>
+            </select>
+            <button type="button" id="temperature_convert">Convert</button>
+            <p id="temperature_result">result will be shown here</p>
+        </section>  
+    </div>
+</body>
+</html>

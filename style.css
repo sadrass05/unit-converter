@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box; /* 让内边距和边框算在总宽度里，输入框不容易撑破盒子 */
+}
+
+h1 {
+    text-align: center;
+}
+
+.demo-card {
+  max-width: 420px;        /* 限制最大宽度，避免宽屏下被拉得特别长 */
+  margin: 24px auto;       /* 上下留白 24px，左右 auto 实现水平居中 */
+  padding: 20px;           /* 盒子里面的内容离边框的距离（内边距） */
+  border: 1px solid #db3a3a;  /* 边框：粗细 样式 颜色 */
+  border-radius: 8px;      /* 圆角 */
+  display: flex;           /* 开启弹性布局 */
+  flex-direction: column;  /* 让里面的子元素从上到下竖着排 */
+  gap: 10px;               /* 每个子元素之间统一隔开 10px，不用再手写 <br> */
+}
+
+.converter-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 8px;
+    padding-top: 12px;
+    border-top: 1px solid #eee; /* 用浅灰细线和上方分类下拉框隔开 */
+}
+
+input,
+select,
+button {
+    padding: 8px 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #29693f;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d7d7d7;
+}
+
+
+.hidden {
+    display: none;
+}
+.error {
+    color: #db3a3a;
+}
